@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Phantomics.ms</title>
+  <meta name="description" content="Discover handpicked finds from Phantomics.ms with clear prices and discounts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="promo">
+    <div class="promo-inner">
+      <span><b>Festive edit</b> — price-checked steals are live</span>
+      <button id="dealsLink" type="button">Shop top deals <span aria-hidden="true">↗</span></button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Phantomics.ms home">
+        <img class="brand-mark" src="assets/phantomics-logo.png" alt="" aria-hidden="true">
+        <span class="brand-copy">Phantomics.ms</span>
+      </a>
+      <nav class="header-actions" aria-label="Primary navigation">
+        <a class="instagram-link" href="https://www.instagram.com/phantomics.ms/" target="_blank" rel="noopener" aria-label="Follow Phantomics.ms on Instagram">
+          <span aria-hidden="true">◎</span> Instagram
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Phantomics.ms</h1>
+        <a class="hero-cta" href="#shop">Explore the edit <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="listTitle">
+      <div class="shop-toolbar">
+        <div class="select-wrap">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="rec">Recommended</option>
+            <option value="new">Newest first</option>
+            <option value="disc">Biggest discount</option>
+            <option value="low">Price: low to high</option>
+          </select>
+        </div>
+        <div class="budget-wrap">
+          <div class="budget-label"><label for="budget">Budget</label><span id="bval">Any price</span></div>
+          <div class="range-row"><span id="bmin">₹100</span><input type="range" id="budget" min="100" max="5198" step="50" value="5198"><span>₹5,198</span></div>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Filter finds"></div>
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Curated catalogue</p>
+          <h2 id="listTitle">Latest Curations</h2>
+        </div>
+        <span class="count" id="count"></span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="brand-mark" src="assets/phantomics-logo.png" alt="" aria-hidden="true">
+        <div><strong>Phantomics.ms</strong><p>Curated with love. Handpicked for you.</p></div>
+      </div>
+      <p id="affiliate-disclosure"><b>Affiliate disclosure:</b> Phantomics.ms is an independent curation platform. When you buy through our links, we may earn an affiliate commission from Amazon, Meesho or partner networks at zero additional cost to you. As an Amazon Associate, I earn from qualifying purchases.</p>
+      <div class="footer-bottom">
+        <span>© 2026 Phantomics.ms</span>
+        <nav aria-label="Footer navigation">
+          <a href="#affiliate-disclosure">Disclosure</a>
+          <a href="https://www.instagram.com/phantomics.ms/" target="_blank" rel="noopener">Instagram</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
